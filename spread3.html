@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spread 3 — Our Song ♡</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-title">
+  <p>SPREAD 3 OF 4</p>
+  <h1>Our Song ♡</h1>
+</div>
+<nav class="spread-nav" aria-label="Book pages">
+  <a href="index.html">Cover</a>
+  <a href="spread1.html">Spread 1</a>
+  <a href="spread2.html">Spread 2</a>
+  <a class="active" href="spread3.html">Spread 3</a>
+  <a href="spread4.html">Spread 4</a>
+</nav>
+<div class="book" id="book" data-prev-href="spread2.html" data-next-href="spread4.html" data-label="SPREAD 3 / 4">
+  <div class="binder-spine" aria-hidden="true">
+    <div class="binder-bar"></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+  </div>
+  <div class="spread-frame">
+    <div class="page-half page-left bg-polka-bold">
+      <div class="player-page">
+        <div class="player-card">
+          <div class="player-art"><img src="photos/music_cover.jpg" alt="Our song"></div>
+          <div class="player-meta">
+            <div><h3>Our Song</h3><p>Always &amp; Forever</p></div>
+            <span>♡</span>
+          </div>
+          <div class="player-progress"></div>
+          <div class="player-times" style="display:flex;justify-content:space-between;"><span>1:12</span><span>3:24</span></div>
+          <div class="player-controls"><span>⏮</span><span>⏸</span><span>⏭</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-half page-right">
+      <div class="music-right">
+        <div class="music-right-text">
+          <div>
+            <p>Life is made of little moments, and somehow, my favourite ones are always the ones I get to share with you.</p>
+            <p>The silly laughs, spontaneous adventures, long mornings, random pictures, and all the little memories in between.</p>
+            <p>Looking through these photos reminds me how lucky I am to have you by my side.</p>
+          </div>
+          <div class="music-signoff">Love You, Always</div>
+        </div>
+        <div class="music-right-strip">
+          <img src="photos/music_top.jpg" alt="Top memory">
+          <img src="photos/music_bottom.jpg" alt="Bottom memory">
+        </div>
+        <div class="music-overlap-photo">
+          <img src="photos/music_middle.jpg" alt="Middle framed memory">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="controls">
+  <button id="prevBtn" onclick="turnPage(-1)">← Back</button>
+  <span id="pageNumber">SPREAD 3 / 4</span>
+  <button id="nextBtn" onclick="turnPage(1)">Next →</button>
+</div>
+<script src="book-flip.js"></script>
+</body>
+</html>

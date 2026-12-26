@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spread 2 — A Little About You ♡</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-title">
+  <p>SPREAD 2 OF 4</p>
+  <h1>A Little About You ♡</h1>
+</div>
+<nav class="spread-nav" aria-label="Book pages">
+  <a href="index.html">Cover</a>
+  <a href="spread1.html">Spread 1</a>
+  <a class="active" href="spread2.html">Spread 2</a>
+  <a href="spread3.html">Spread 3</a>
+  <a href="spread4.html">Spread 4</a>
+</nav>
+<div class="book" id="book" data-prev-href="spread1.html" data-next-href="spread3.html" data-label="SPREAD 2 / 4">
+  <div class="binder-spine" aria-hidden="true">
+    <div class="binder-bar"></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+  </div>
+  <div class="spread-frame">
+    <div class="page-half page-left bg-brown">
+      <div class="about-left">
+        <div class="about-text">
+          <h2>a little about you</h2>
+          <p>You have your own little way of making people feel comfortable. There's something special about the way you carry yourself and see the world.</p>
+          <p>You're a mix of little things that make you, you. Your habits, your laughter, and even the smallest details make you someone worth knowing.</p>
+          <p>I hope you see yourself the way the people who love you see you. You're more special than you think.</p>
+        </div>
+        <div class="lace-strip left-page-lace"></div>
+        <div class="photostrip">
+          <img src="photos/strip1.jpg" alt="Strip 1">
+          <img src="photos/strip2.jpg" alt="Strip 2">
+          <img src="photos/strip3.jpg" alt="Strip 3">
+          <img src="photos/strip4.jpg" alt="Strip 4">
+        </div>
+      </div>
+    </div>
+    <div class="page-half page-right bg-polka">
+      <div class="polka-right">
+        <div class="lace-strip right-page-lace"></div>
+        <img class="framed-large-photo" src="photos/feature.jpg" alt="Favourite moment">
+      </div>
+    </div>
+  </div>
+</div>
+<div class="controls">
+  <button id="prevBtn" onclick="turnPage(-1)">← Back</button>
+  <span id="pageNumber">SPREAD 2 / 4</span>
+  <button id="nextBtn" onclick="turnPage(1)">Next →</button>
+</div>
+<script src="book-flip.js"></script>
+</body>
+</html>

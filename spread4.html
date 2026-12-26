@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spread 4 — Dear Sweetheart ♡</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-title">
+  <p>SPREAD 4 OF 4</p>
+  <h1>Dear Sweetheart ♡</h1>
+</div>
+<nav class="spread-nav" aria-label="Book pages">
+  <a href="index.html">Cover</a>
+  <a href="spread1.html">Spread 1</a>
+  <a href="spread2.html">Spread 2</a>
+  <a href="spread3.html">Spread 3</a>
+  <a class="active" href="spread4.html">Spread 4</a>
+</nav>
+<div class="book" id="book" data-prev-href="spread3.html" data-next-href="index.html" data-label="SPREAD 4 / 4">
+  <div class="binder-spine" aria-hidden="true">
+    <div class="binder-bar"></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+    <div class="ring-set"><span class="eyelet"></span><span class="ring-arch"></span><span class="eyelet"></span></div>
+  </div>
+  <div class="spread-frame">
+    <div class="page-half page-left bg-brown">
+      <div class="sweetheart-left">
+        <div class="ornate-lace-frame">
+          <img src="photos/sweetheart.jpg" alt="Dear sweetheart">
+        </div>
+        <div class="sweetheart-text">
+          <h2>dear sweetheart</h2>
+          <p>I'm so grateful that life brought us together. Thank you for being someone I can laugh with, share my stories with, and make the funniest memories with.</p>
+          <p>No matter where life takes us, I hope we'll always look out for one another and keep growing through the years. ♡</p>
+        </div>
+      </div>
+    </div>
+    <div class="page-half page-right bg-brown-striped">
+      <div class="three-stack-right">
+        <span class="star-dot" style="top:12%;right:12%;">✦</span>
+        <span class="star-dot" style="top:34%;left:14%;">✦</span>
+        <span class="star-dot" style="top:54%;right:10%;">✦</span>
+        <span class="star-dot" style="top:72%;left:10%;">✦</span>
+        <span class="star-dot" style="bottom:14%;right:8%;">✦</span>
+        <div class="stack-item">
+          <span class="stack-label left">My favourite<br>human ♡</span>
+          <img src="photos/stack1.jpg" alt="Stack 1">
+        </div>
+        <div class="stack-item">
+          <img src="photos/stack2.jpg" alt="Stack 2">
+          <span class="stack-label right">Just The Two</span>
+        </div>
+        <div class="stack-item">
+          <img src="photos/stack3.jpg" alt="Stack 3">
+          <span class="stack-label bottom">Always &amp; Always</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="controls">
+  <button id="prevBtn" onclick="turnPage(-1)">← Back</button>
+  <span id="pageNumber">SPREAD 4 / 4</span>
+  <button id="nextBtn" onclick="turnPage(1)">Back to Cover →</button>
+</div>
+<script src="book-flip.js"></script>
+</body>
+</html>
